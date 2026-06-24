@@ -1,0 +1,14 @@
+# Ambiente virtual
+venv/
+.venv/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Saída de render do Manim (os vídeos finais ficam versionados em videos/)
+media/
+
+# Sistema
+.DS_Store
+Thumbs.db
